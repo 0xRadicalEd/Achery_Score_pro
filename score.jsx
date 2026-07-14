@@ -1,15 +1,4 @@
 
-
-Skip to content
-Using Gmail with screen readers
-2 of 11,928
-G
-Inbox
-
-Radical Edward <mathew.ashanahan@gmail.com>
-11:50 PM (1 minute ago)
-to me
-
 import React, { useState, useRef } from "react";
 import { ChevronLeft, RotateCcw, Trophy, Check } from "lucide-react";
 
@@ -872,7 +861,3 @@ export default function App() {
     </div>
   );
 }
-
-
-Rev. Matt A  Shannon
-Ordained Dudeist Priest
